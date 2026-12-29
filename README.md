@@ -400,6 +400,12 @@ This project demonstrates my ability to:
 
 The focus was on using data to answer operational questions and support better decisions.
 
+
+
+## Project Documentation
+
+For a detailed explanation of the project's objectives, dataset, data preparation process, analytical methods, key findings, and operational recommendations, see the [Project Methodology](documentation/project_methodology.md).
+
 ## Author
 
 George Zacharia
